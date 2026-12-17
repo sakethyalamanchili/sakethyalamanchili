@@ -1,34 +1,56 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img alt="Saketh Yalamanchili, AI Engineer and Machine Learning Engineer" src="banner-light.svg" width="100%">
+</picture>
 
-# Saketh Yalamanchili
+<p align="center">
+  <a href="https://sakethyalamanchili.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sakethyalamanchili/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sakethyalamanchili@outlook.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://medium.com/@sakethyalamanchili"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
 
-**AI/ML Engineer · MS Data Science, Florida Atlantic University (GPA 4.0)**
+I build and evaluate AI systems that hold up outside a notebook, mostly LLM pipelines and clinical ML.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://sakethyalamanchili.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakethyalamanchili/)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@sakethyalamanchili)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:sakethyalamanchili@outlook.com)
+Most recently I was an AI Software Engineer Intern at **Sivotec**, working on a clinical genomics platform. I owned the redesign of its diagnosis engine and built the LLM evaluation pipeline the team now uses as its standard quality check.
 
-</div>
+**M.S. Data Science and Analytics**, Florida Atlantic University (4.0 GPA, December 2026).
 
-I build AI systems that ship. Currently building biomedical NLP pipelines for a genomics platform at Sivotec Inc. and doing applied AI research at FAU.
+**Open to full-time AI/ML, Data Science and Software Engineering roles starting January 2027.**
 
-My work spans clinical ML, agentic AI, and biomedical NLP. Before that, I spent two years building Snapchat AR lenses. 300+ lenses, 219B+ views. That taught me more about shipping fast than anything else.
+## Experience
 
-Open to full-time AI/ML Engineering and Data Science roles starting early 2027.
-
-## Projects
-
-| Project | Description | Stack |
+| Where | What I did | When |
 |---|---|---|
-| [MOSAIC](https://github.com/sakethyalamanchili) | Fairness-aware CVD risk prediction on 551K+ NIH patients. AUROC 0.93, 74% reduction in Black-White AUC gap. FastAPI clinical decision support with SHAP explainability and a 4-agent Gemini pipeline. FAU All of Us Hackathon Winner. | XGBoost, SHAP, Gemini, FastAPI, Next.js, BigQuery |
-| [DARWIN-PHOENIX](https://github.com/sakethyalamanchili/DARWIN-PHOENIX) | Co-evolutionary LLM framework where a generator and adversary compete to produce better code. Introduced behavioral fingerprinting via TF-IDF cosine drift as a degradation signal. 656 runs, 4 conditions. arXiv preprint. | LangGraph, Qwen3-32B, HumanEval+, Python, Docker |
-| [CareGuide](https://github.com/sakethyalamanchili/Health-Scribe) | Deterministic 5-agent pipeline that de-identifies EHR records, grounds care plans via RAG on USPSTF guidelines, and generates a gamified Health Engagement Score. | LangGraph, RAG, ChromaDB, Gemini, Streamlit |
-| [OURI Assistant](https://github.com/sakethyalamanchili/OURI_Assistant) | Gemini-powered Next.js app connecting FAU undergraduates with faculty research opportunities. Built for and deployed at FAU. | Gemini, Next.js, Vercel |
-| [Stochastic Cliff Walking](https://github.com/sakethyalamanchili/stochastic-cliff-walking) | Benchmarks SARSA, Q-Learning, and Double Q-Learning under stochastic wind and slip dynamics with theoretical ground truth via Model-Based Value Iteration. | Python, OpenAI Gym |
+| **Sivotec Inc.**<br>AI Software Engineer Intern | Redesigned the core diagnosis ranking engine after testing 10+ model designs: 63% top-1 and 84% top-5 accuracy at 0.13 s on CPU. Built an LLM-as-judge benchmark on 1,120 published rare-disease cases. Set up CI with 50 new integration tests for a HIPAA-regulated backend. | 2026 |
+| **Florida Atlantic University**<br>Graduate Research Assistant, VIP Program | Built the Power BI evaluation pipeline adopted as the program standard as it grew from 4 to 9 research teams. Led the university's first validation study of an AI literacy assessment. Shipped an LLM advising tool that staff use in live sessions. | 2025 to 2026 |
+| **Levicent Software Technologies**<br>Internship | Cut chatbot response time 50% with PyTorch quantization and FastAPI. Added Spanish and French support by fine-tuning XLM-RoBERTa, lifting engagement 20%. | 2024 |
+| **Snap Inc.**<br>Official Lens Creator, Freelance | Built 300+ AR lenses with real-time face, body and hand tracking and on-device SnapML models. 219B+ views and 750K+ followers. | 2022 to 2024 |
 
-## Stack
+## Featured projects
 
-`Python` `PyTorch` `TensorFlow` `Keras` `Scikit-learn` `XGBoost` `HuggingFace` `SAPBERT` `LoRA/PEFT`
-`LangChain` `LangGraph` `DSPy` `RAG` `ChromaDB` `Gemini API` `OpenAI API`
-`FastAPI` `Docker` `GCP` `Next.js` `React` `Streamlit` `SQL` `Power BI`
+| Project | What it is | Stack |
+|---|---|---|
+| [**DARWIN-PHOENIX**](https://github.com/sakethyalamanchili/DARWIN-PHOENIX) | Co-evolutionary LLM framework where a generator and an adversary compete to produce more reliable code. Introduced behavioral fingerprinting (TF-IDF cosine drift) as an early signal of quality loss. Co-evolution cut code-quality drops to 6.7% from 9.8% across 656 runs and 4 conditions. arXiv preprint. | LangGraph, Qwen3-32B, HumanEval+, Python, Docker |
+| **MOSAIC** | Fairness-aware cardiovascular risk prediction on 551K+ NIH All of Us patient records. 0.93 AUROC with a 74% smaller Black-White AUC gap. FastAPI clinical decision support with SHAP explanations and a 4-agent Gemini pipeline. 3rd place, FAU Precision Medicine Hackathon. | XGBoost, SHAP, Gemini, FastAPI, Next.js, BigQuery |
+| [**CareGuide**](https://github.com/sakethyalamanchili/Health-Scribe) | Deterministic multi-agent pipeline that de-identifies EHR records, grounds care plans in USPSTF guidelines with RAG, and generates a Health Engagement Score. | LangGraph, RAG, ChromaDB, Gemini, Streamlit |
+| [**OURI Assistant**](https://github.com/sakethyalamanchili/OURI_Assistant) | AI tool FAU staff use to match students with faculty mentors and research programs, with grounded search and email-ready session summaries. [Live app](https://fau-ouri-assistant.vercel.app) | Gemini, Vercel AI SDK, Next.js, TypeScript |
+| [**Stochastic Cliff Walking**](https://github.com/sakethyalamanchili/stochastic-cliff-walking) | Benchmarks SARSA, Q-Learning and Double Q-Learning under stochastic wind and slip, with model-based value iteration as ground truth. | Python, OpenAI Gym |
+
+## Tools I use
+
+**Languages:** Python · SQL · TypeScript · JavaScript · C++
+
+**ML and LLMs:** PyTorch · TensorFlow · scikit-learn · XGBoost · Hugging Face · LoRA · LangChain · LangGraph · DSPy · RAG · MCP
+
+**Data:** Pandas · NumPy · Spark · Airflow · Snowflake · dbt · BigQuery · Power BI
+
+**Engineering:** FastAPI · React · Next.js · PostgreSQL · Docker · Kubernetes · GitHub Actions · AWS · Azure · GCP
+
+## Writing
+
+I write about applied AI and what I learn building it on [Medium](https://medium.com/@sakethyalamanchili).
+
+---
+
+<p align="center">Best way to reach me: <a href="mailto:sakethyalamanchili@outlook.com">sakethyalamanchili@outlook.com</a></p>
